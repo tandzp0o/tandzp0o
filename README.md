@@ -58,5 +58,5 @@ Hiện công tác tại **Viện Chuyển đổi số — Trường Đại học
 ### Học vấn
 
 - **Trường Đại học Công Thương TP. Hồ Chí Minh (HUIT)**
-  - **Thạc sĩ Công nghệ Thông tin** — *Đang thực hiện đề án tốt nghiệp (nghiên cứu, phát triển, ứng dụng các thuật toán và mô hình AI)*
+  - **Học viên Cao học ngành Công nghệ Thông tin** — *Đang thực hiện đề án tốt nghiệp (nghiên cứu, phát triển, ứng dụng các thuật toán và mô hình AI)*
   - **Cử nhân Công nghệ Thông tin** *(2025)*

@@ -58,5 +58,5 @@ Currently working at the **Institute of Digital Transformation — Ho Chi Minh C
 ### Education
 
 - **Ho Chi Minh City University of Industry and Trade (HUIT)**
-  - **M.Sc. in Information Technology** — *Thesis in progress (research, development, and application of AI algorithms and models)*
+  - **Master's Student in Information Technology** — *Thesis in progress (research, development, and application of AI algorithms and models)*
   - **B.Sc. in Information Technology** *(2025)*
