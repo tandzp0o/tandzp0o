@@ -17,7 +17,7 @@
 
 Lập trình viên Fullstack làm việc với **Next.js, React, Node.js, ASP.NET Core** và **SQL Server / MongoDB / PostgreSQL**. Tập trung xây dựng và đưa vào vận hành trọn vẹn các hệ thống nghiệp vụ — từ phân tích yêu cầu, thiết kế kiến trúc đến triển khai thực tế cho đơn vị giáo dục và doanh nghiệp SME.
 
-Hiện công tác tại **Viện Chuyển đổi số — Trường Đại học Công Thương TP.HCM (HUIT)** và đang hoàn thiện chương trình **Thạc sĩ Công nghệ Thông tin** (có tìm hiểu thêm về AI). Ngoài công việc chính, tôi phát triển một số ứng dụng web tiện ích và thử nghiệm làm game bằng Unity như một sở thích cá nhân.
+Hiện công tác tại **Viện Chuyển đổi số — Trường Đại học Công Thương TP.HCM (HUIT)** và đang hoàn thiện chương trình **Thạc sĩ Công nghệ Thông tin** (nghiên cứu, phát triển, ứng dụng các thuật toán và mô hình AI). Ngoài công việc chính, tôi phát triển một số ứng dụng web tiện ích và thử nghiệm làm game bằng Unity như một sở thích cá nhân.
 
 ### Kinh nghiệm làm việc
 
@@ -40,10 +40,9 @@ Hiện công tác tại **Viện Chuyển đổi số — Trường Đại học
 | **Hệ thống ERP / CRM doanh nghiệp** | Quản lý bán hàng, khách hàng, quy trình nội bộ và báo cáo (Truong Giang ERP, Garage CRM) | `Next.js`, `Node.js`, `MongoDB` |
 | **Quản lý đào tạo & trường học** | Hệ thống kết quả học tập (Clean Architecture, JWT), sổ đầu bài tiểu học và quản lý trung tâm thí nghiệm | `ASP.NET Core 8`, `Angular`, `Next.js`, `PostgreSQL` |
 | **Website doanh nghiệp & TMĐT** | Website giới thiệu dịch vụ, tuyển dụng và đặt hàng trực tuyến | `ASP.NET`, `React`, `Next.js`, `SQL Server` |
-| **TonFin** | Ứng dụng quản lý tài chính cá nhân đa ví, ngân sách tháng và mục tiêu tiết kiệm | `Next.js`, `TypeScript`, `MongoDB` |
+| **[TonFin](https://tonfin.ton.id.vn)** ([repo](https://github.com/tandzp0o/expense-tracker)) | Ứng dụng quản lý tài chính cá nhân đa ví, ghi nhận thu chi, ngân sách tháng, mục tiêu tiết kiệm và phân tích xu hướng | `React`, `Express`, `TypeScript`, `MongoDB`, `Firebase` |
 | **Nền tảng quản lý dạy lái xe** | Ôn tập lý thuyết, thi thử, đặt lịch học 1-1 và theo dõi giờ thực hành | `Next.js`, `PostgreSQL`, `Drizzle ORM` |
 | **[Việc Nhà](https://todolist-housework.vercel.app)** | PWA nhắc việc gia đình với thông báo đẩy lặp lại cho đến khi hoàn thành | `Next.js`, `PWA`, `MongoDB` |
-| **[Expense Tracker](https://github.com/tandzp0o/expense-tracker)** | Ứng dụng theo dõi chi tiêu cá nhân tích hợp xác thực Firebase | `React`, `Express`, `TypeScript`, `Firebase` |
 
 > Phần lớn mã nguồn các hệ thống triển khai thực tế thuộc kho lưu trữ riêng tư hoặc của tổ chức. Xem thêm thông tin và bản demo tại **[ton.id.vn](https://ton.id.vn)**.
 
@@ -59,5 +58,5 @@ Hiện công tác tại **Viện Chuyển đổi số — Trường Đại học
 ### Học vấn
 
 - **Trường Đại học Công Thương TP. Hồ Chí Minh (HUIT)**
-  - **Thạc sĩ Công nghệ Thông tin** — *Đang thực hiện đề án tốt nghiệp (tìm hiểu thêm về AI)*
+  - **Thạc sĩ Công nghệ Thông tin** — *Đang thực hiện đề án tốt nghiệp (nghiên cứu, phát triển, ứng dụng các thuật toán và mô hình AI)*
   - **Cử nhân Công nghệ Thông tin** *(2025)*
