@@ -43,24 +43,24 @@ def hero(lang: str) -> str:
     w, h = 1200, 224
     copy = {
         "vi": {
-            "kicker": "~/tandzp0o  ·  TP. HỒ CHÍ MINH, VIỆT NAM",
-            "role": "Lập trình viên Fullstack  ·  Next.js · ASP.NET Core · Node.js",
+            "kicker": "~/tandzp0o  |  TP. HỒ CHÍ MINH, VIỆT NAM",
+            "role": "Lập trình viên Fullstack  |  Next.js, ASP.NET Core, Node.js",
             "tags": ["Hệ thống Đại học", "ERP / CRM Doanh nghiệp", "Web Apps & SaaS"],
             "meta_lines": [
                 ("role", "fullstack-developer"),
                 ("stack", "next.js / .net / sql"),
-                ("focus", "end-to-end systems"),
+                ("focus", "business web systems"),
                 ("web", "ton.id.vn"),
             ],
         },
         "en": {
-            "kicker": "~/tandzp0o  ·  HO CHI MINH CITY, VIETNAM",
-            "role": "Fullstack Software Developer  ·  Next.js · ASP.NET Core · Node.js",
-            "tags": ["Institutional Systems", "Enterprise ERP / CRM", "Web Apps & SaaS"],
+            "kicker": "~/tandzp0o  |  HO CHI MINH CITY, VIETNAM",
+            "role": "Fullstack Software Developer  |  Next.js, ASP.NET Core, Node.js",
+            "tags": ["University Systems", "Business ERP / CRM", "Web Apps & SaaS"],
             "meta_lines": [
                 ("role", "fullstack-developer"),
                 ("stack", "next.js / .net / sql"),
-                ("focus", "end-to-end systems"),
+                ("focus", "business web systems"),
                 ("web", "ton.id.vn"),
             ],
         },

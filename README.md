@@ -1,5 +1,5 @@
 <div align="right">
-  <sub><strong>Tiếng Việt</strong> · <a href="README.en.md">English</a></sub>
+  <sub><strong>Tiếng Việt</strong> | <a href="README.en.md">English</a></sub>
 </div>
 
 <div align="center">
@@ -15,26 +15,26 @@
 
 ### Giới thiệu
 
-Lập trình viên Fullstack làm việc với **Next.js, React, Node.js, ASP.NET Core** và **SQL Server / MongoDB / PostgreSQL**. Tập trung xây dựng và đưa vào vận hành trọn vẹn các hệ thống nghiệp vụ — từ phân tích yêu cầu, thiết kế kiến trúc đến triển khai thực tế cho đơn vị giáo dục và doanh nghiệp SME.
+Lập trình viên Fullstack làm việc với **Next.js, React, Node.js, ASP.NET Core** và **SQL Server / MongoDB / PostgreSQL**. Tập trung xây dựng và vận hành các hệ thống nghiệp vụ — từ phân tích yêu cầu, phát triển tính năng đến triển khai thực tế cho đơn vị giáo dục và doanh nghiệp nhỏ.
 
-Hiện công tác tại **Viện Chuyển đổi số — Trường Đại học Công Thương TP.HCM (HUIT)** và đang hoàn thiện chương trình **Thạc sĩ Công nghệ Thông tin** (nghiên cứu, phát triển, ứng dụng các thuật toán và mô hình AI). Ngoài công việc chính, tôi phát triển một số ứng dụng web tiện ích và thử nghiệm làm game bằng Unity như một sở thích cá nhân.
+Hiện công tác tại **Viện Chuyển đổi số — Trường Đại học Công Thương TP.HCM (HUIT)** và đang thực hiện đề án tốt nghiệp cao học ngành **Công nghệ Thông tin** (nghiên cứu, phát triển, ứng dụng các thuật toán và mô hình AI). Ngoài công việc chính, tôi làm một số ứng dụng web tiện ích và thử nghiệm phát triển game bằng Unity như sở thích cá nhân.
 
 ### Kinh nghiệm làm việc
 
-- **Viện Chuyển đổi số — ĐH Công Thương TP.HCM (HUIT)** · *Lập trình viên* (`07/2026 – Nay`)
+- **Viện Chuyển đổi số — ĐH Công Thương TP.HCM (HUIT)** | *Lập trình viên* (`07/2026 – Nay`)
   - Xây dựng và vận hành các hệ thống nghiệp vụ cấp trường: quản lý điểm rèn luyện, điểm công tác xã hội (CTXH) và điều hành công việc khoa.
   - Công nghệ: `ASP.NET Core`, `TypeScript`, `SQL Server`, `Docker`.
-- **Wows** · *Lập trình viên R&D* (`01/2026 – 07/2026`)
+- **Wows** | *Lập trình viên R&D* (`01/2026 – 07/2026`)
   - Phát triển và triển khai các phân hệ ERP/CRM trên nền tảng `Next.js (App Router)`, `Node.js` và `MongoDB`.
-  - Xây dựng luồng nghiệp vụ thời gian thực, tích hợp API, tối ưu truy vấn cơ sở dữ liệu; trực tiếp làm việc với khách hàng từ khảo sát yêu cầu đến đào tạo và hỗ trợ vận hành.
-- **Mạng Xuyên Việt** · *Lập trình viên* (`04/2025 – 10/2025`)
+  - Xây dựng luồng nghiệp vụ thời gian thực, tích hợp API, tối ưu truy vấn cơ sở dữ liệu; làm việc trực tiếp với khách hàng từ khảo sát yêu cầu đến hướng dẫn sử dụng và hỗ trợ vận hành.
+- **Mạng Xuyên Việt** | *Lập trình viên* (`04/2025 – 10/2025`)
   - Phát triển và bảo trì các ứng dụng web doanh nghiệp bằng `ASP.NET WebForms` và `SQL Server`, chú trọng tính ổn định và hiệu năng theo yêu cầu khách hàng.
-- **Long Phát CRM** · *Thực tập sinh Lập trình* (`09/2024 – 12/2024`)
+- **Long Phát CRM** | *Thực tập sinh Lập trình* (`09/2024 – 12/2024`)
   - Tùy biến và phát triển luồng nghiệp vụ trên `SuiteCRM` bằng `PHP` và `JavaScript`.
 
 ### Dự án tiêu biểu
 
-| Dự án | Phạm vi & Giá trị mang lại | Công nghệ |
+| Dự án | Mô tả | Công nghệ |
 |:---|:---|:---|
 | **Hệ thống nghiệp vụ sinh viên (HUIT)** | Quản lý điểm rèn luyện, điểm CTXH và điều hành công việc khoa cho toàn trường | `ASP.NET Core`, `TypeScript`, `SQL Server`, `Docker` |
 | **Hệ thống ERP / CRM doanh nghiệp** | Quản lý bán hàng, khách hàng, quy trình nội bộ và báo cáo (Truong Giang ERP, Garage CRM) | `Next.js`, `Node.js`, `MongoDB` |
@@ -58,5 +58,5 @@ Hiện công tác tại **Viện Chuyển đổi số — Trường Đại học
 ### Học vấn
 
 - **Trường Đại học Công Thương TP. Hồ Chí Minh (HUIT)**
-  - **Học viên Cao học ngành Công nghệ Thông tin** — *Đang thực hiện đề án tốt nghiệp (nghiên cứu, phát triển, ứng dụng các thuật toán và mô hình AI)*
   - **Cử nhân Công nghệ Thông tin** *(2025)*
+  - **Đang thực hiện đề án tốt nghiệp cao học Công nghệ Thông tin** — *Nghiên cứu, phát triển, ứng dụng các thuật toán và mô hình AI*
